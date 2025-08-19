@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Upload App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📸 Photo Upload</h1>
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-content">
+                <p>Drag & drop your photo here or click to select</p>
+                <input type="file" id="fileInput" accept="image/*" hidden>
+                <button id="selectButton">Select Photo</button>
+            </div>
+        </div>
+        <div class="preview" id="preview" hidden>
+            <img id="previewImage" alt="Preview">
+            <p id="fileName"></p>
+            <button id="uploadButton">Upload Photo</button>
+        </div>
+        <div class="status" id="status"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
